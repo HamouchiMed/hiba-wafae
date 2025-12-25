@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Activités - Tourisme Durable à Dakhla</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="activites-header">
+        <div class="header-tagline">Tourisme responsable · Dakhla</div>
+        <h1>Activités Durables à Dakhla</h1>
+        <p>
+            Découvrez des activités respectueuses de l'environnement et bénéfiques pour les communautés locales.
+        </p>
+    </header>
+
+    <nav>
+        <div class="nav-inner">
+            <div class="logo">Dakhla Durable</div>
+            <ul class="nav-links">
+                <li><a href="index.html#accueil">Accueil</a></li>
+                <li>Activités</li>
+                <li><a href="hebergements.html">Hébergements</a></li>
+                <li><a href="itineraires.html">Itinéraires</a></li>
+                <li><a href="bonnes-pratiques.html">Bonnes pratiques</a></li>
+                <li><a href="gastronomie.html">Gastronomie</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+            <button class="toggle-theme" id="toggleThemeBtn">
+                <span class="label">Mode clair</span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="activites">
+            <h2>Activités durables</h2>
+            <p class="section-intro">
+                Choisissez des activités qui ont un impact limité sur l’environnement et qui
+                contribuent à l’économie locale. Filtrez par type pour préparer votre séjour.
+            </p>
+
+            <div class="filters">
+                <label>Filtrer par type&nbsp;:</label>
+                <div class="filter-btns">
+                    <button class="filter-btn active" data-filter="all">Toutes</button>
+                    <button class="filter-btn" data-filter="nature">Nature</button>
+                    <button class="filter-btn" data-filter="mer">Mer</button>
+                    <button class="filter-btn" data-filter="culture">Culture</button>
+                    <button class="filter-btn" data-filter="bien-etre">Bien-être</button>
+                </div>
+            </div>
+
+            <div class="activities-grid" id="activitiesGrid">
+                <article class="activity-card" data-category="mer">
+                    <div class="activity-type">Mer</div>
+                    <h3>Kitesurf responsable</h3>
+                    <img src="assets/Kitesurfing in Dakhla.png" alt="Kitesurfing in Dakhla" style="width:100%; border-radius:0.5rem; margin-bottom:0.5rem;">
+                    <p>
+                        Pratique encadrée par des écoles locales engagées, avec des groupes
+                        limités et du matériel respectueux du milieu marin.
+                    </p>
+                </article>
+
+                <article class="activity-card" data-category="nature">
+                    <div class="activity-type">Nature</div>
+                    <h3>Observation des oiseaux</h3>
+                    <img src="assets/Bird watching in Dakhla.png" alt="Bird watching in Dakhla" style="width:100%; border-radius:0.5rem; margin-bottom:0.5rem;">
+                    <p>
+                        Sorties en petit groupe dans la lagune pour observer flamants roses
+                        et autres espèces migratrices sans les déranger.
+                    </p>
+                </article>
+
+                <article class="activity-card" data-category="culture">
+                    <div class="activity-type">Culture</div>
+                    <h3>Visite guidée des villages</h3>
+                    <img src="assets/Sahraoui village in Dakhla.png" alt="Sahraoui village in Dakhla" style="width:100%; border-radius:0.5rem; margin-bottom:0.5rem;">
+                    <p>
+                        Découverte des traditions sahraouies, de l’artisanat local et de la
+                        vie quotidienne des habitants.
+                    </p>
+                </article>
+
+                <article class="activity-card" data-category="bien-etre">
+                    <div class="activity-type">Bien-être</div>
+                    <h3>Yoga face à la lagune</h3>
+                    <img src="assets/Yoga by the laguna in Dakhla.png" alt="Yoga by the laguna in Dakhla" style="width:100%; border-radius:0.5rem; margin-bottom:0.5rem;">
+                    <p>
+                        Séances au lever ou au coucher du soleil, dans des espaces aménagés
+                        en respectant la faune et la flore.
+                    </p>
+                </article>
+
+                <article class="activity-card" data-category="nature">
+                    <div class="activity-type">Nature</div>
+                    <h3>Randonnée dans les dunes</h3>
+                    <img src="assets/Dune hiking in Dakhla.png" alt="Dune hiking in Dakhla" style="width:100%; border-radius:0.5rem; margin-bottom:0.5rem;">
+                    <p>
+                        Balades accompagnées par des guides locaux pour comprendre les
+                        écosystèmes désertiques et leurs fragilités.
+                    </p>
+                </article>
+
+                <article class="activity-card" data-category="culture">
+                    <div class="activity-type">Culture</div>
+                    <h3>Atelier d’artisanat</h3>
+                    <img src="assets/Sahraoui craftsmanship in Dakhla.png" alt="Sahraoui craftsmanship in Dakhla" style="width:100%; border-radius:0.5rem; margin-bottom:0.5rem;">
+                    <p>
+                        Initiation à la fabrication de produits artisanaux en soutenant des
+                        coopératives dirigées par des femmes.
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Projet pédagogique <span class="highlight">Tourisme Durable à Dakhla</span> ·
+            Développement Web – HTML5, CSS3, JavaScript
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
